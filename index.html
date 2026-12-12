@@ -5,7 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bones</title>
   <style> 
-  
+  .popup-overlay {
+      display: none; 
+      position: fixed; 
+      inset: 0;
+       justify-content: center;
+       align-items: center;}
+       .popup-box{  background: #f4efe6; 
+         max-width: 550px; 
+         max-height: 80vh;  
+          overflow-y: auto; 
+          text-align: left;   
+          border: 4.7px solid #1e3a5f;
+          
+      padding: 20px;}
+      .close-btn{
+        cursor: pointer; 
+      }
+
   h1 {text-align: center;
     background-color: antiquewhite;
     color: solid black;
@@ -65,6 +82,14 @@
 
 
       }
+      .popup-link {
+  color: #1e3a5f;
+  font-weight: bold;
+  cursor: pointer;
+      }
+      .popup-link:hover {
+  color: #000000;
+}
   </style>
 
 </head>
@@ -73,7 +98,9 @@
   <button class="button" onclick="window.location.href='game.html'" autofocus>Play</button>
   <picture>
    <img class="picture "src= "LANCE.jpeg" alt="Dr. Lance Sweets"></picture>
-  <p color: black>This is a fanpage deidcated to Dr. Lance Sweets.<br>
+  <p color: black>This is a fanpage deidcated to Dr. Lance Sweets.
+    <br>
+    More info about him <span class="popup-link" onclick="openPopup()">here</span>
     
      </p>
 <blockquote class="quote q1"">
@@ -85,7 +112,34 @@
     <blockquote class="quote q3"">
       "I really want to tell my girlfriend I helped catch a murderer. Be a good night for me."
     </blockquote>
+    <div id="popup" class="popup-overlay">
+    <div class="popup-box">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2> Lance Sweets  </h2>
+      <p> He was an FBI psychologist and Criminal Profiler, mainly assigned to Seeley Booth and Temperance Brennan.<b>
+        <br>Childhood and teen years:<br>
+      </b>He was born in 1985.<br> He was soon put in foster care where he was abused until adopted at 6 by Finelys, a loving eldery couple. <br>
+      Despite this, He fast-tracked and finsihed school earlier. There isn't an official timeline for that, however the fact that he got a phD at 21 speaks volumes.
+    <b>Education:</b>
+    <br>Undergraduate - Degree in psychology from the University of Toronto
+<br>Masters - Degree in abnormal psychology from Temple University
+<br>Doctorate - Degrees in clinical psychology and behavioral analysis from Columbia University and University of Pennsylvania.
+<br><b>Romantical relationships:</b>
+<br >Daisy Wick - one of Dr. Brennan's interns.<br>
+April - a tropical fish specialist until she broke up with him in "The Man in the Mud".<br>
+
+  </p>
     
+    </div>
+    </div>
+    <script>
+    function openPopup() {
+      document.getElementById("popup").style.display = "flex";
+    }
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
 
 </body>
 </html>
