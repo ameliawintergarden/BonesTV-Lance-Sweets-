@@ -2,7 +2,7 @@
   {question : "Who plays Lance?",
     correct_answer: "John Francis Daley",
     incorrect_answers: ["John Miller", "Henry Finnigan", "John Mayer"],
-    image: "lance_8.webp"
+    image: "LANCE_2.jpeg"
 },
 {question : "When is his first appearance?",
     correct_answer: "season 3",
@@ -33,6 +33,7 @@
 
 ]
 const ques = document.getElementById("ques");
+const sidePic = document.getElementById("side-pic");
 
 let currQuestion = 0;
 let score = 0;
@@ -41,7 +42,9 @@ function loadQues (){
     const opt = document.getElementById("opt");
      const current = Questions[currQuestion];
       ques.innerText = current.question;
+     sidePic.removeAttribute("src");
       document.getElementById("side-pic").src = current.image;
+
        opt.innerHTML = "";
        [current.correct_answer]
         .concat(current.incorrect_answers)
