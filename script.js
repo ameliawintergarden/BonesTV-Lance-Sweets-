@@ -1,9 +1,8 @@
-
-const Questions = [
+ const Questions = [
   {question : "Who plays Lance?",
     correct_answer: "John Francis Daley",
     incorrect_answers: ["John Miller", "Henry Finnigan", "John Mayer"],
-    image: "lance_2.jpeg"
+    image: "lance_8.webp"
 },
 {question : "When is his first appearance?",
     correct_answer: "season 3",
@@ -76,5 +75,3 @@ function loadScore() {
         totalScore.innerHTML += `<p>${index + 1}. ${el.correct_answer}</p>`;
     });
 }
-
-
