@@ -2,27 +2,33 @@
 const Questions = [
   {question : "Who plays Lance?",
     correct_answer: "John Francis Daley",
-    incorrect_answers: ["John Miller", "Henry Finnigan", "John Mayer"]
+    incorrect_answers: ["John Miller", "Henry Finnigan", "John Mayer"],
+    image: "lance_2.jpeg"
 },
-{question : "When is his first appearnace?",
+{question : "When is his first appearance?",
     correct_answer: "season 3",
-    incorrect_answers: ["season 1", "season 7", "season 2"]
+    incorrect_answers: ["season 1", "season 7", "season 2"],
+    image: "LANCE_3.jpeg"
 },
-{question : "Did Lance knew he had become a father?",
+{question : "Did Lance know he had become a father?",
     correct_answer: "no",
-    incorrect_answers: ["yes, Daisy told him", "yes, Booth told him"]
+    incorrect_answers: ["yes, Daisy told him", "yes, Booth told him"],
+    image: "LANCE_4.webp",
 },
 {question : "Who does Lance look up to the most?",
     correct_answer: "Booth",
-    incorrect_answers: ["Brennan", "Daisy", "his mom"]
+    incorrect_answers: ["Brennan", "Daisy", "his mom"],
+    image: "LANCE5.jpeg"
 },
 {question : "What does Booth call Sweets' ability to predict behavior?",
     correct_answer: "jedi mind tricks",
-    incorrect_answers: ["pshycoanlysis", "madness", "charm'"]
+    incorrect_answers: ["psychoanalysis", "madness", "charm'"],
+    image: "LANCE_6.jpeg"
 },
 {question : "Which Bones spin-off has a guest appearance by him?",
     correct_answer: "The finder",
-    incorrect_answers: ["sorrow", "The willow tree", "magician"]
+    incorrect_answers: ["sorrow", "The willow tree", "magician"],
+    image: "LANCE_7.jpeg"
 },
 
 
@@ -36,6 +42,7 @@ function loadQues (){
     const opt = document.getElementById("opt");
      const current = Questions[currQuestion];
       ques.innerText = current.question;
+      document.getElementById("side-pic").src = current.image;
        opt.innerHTML = "";
        [current.correct_answer]
         .concat(current.incorrect_answers)
@@ -46,8 +53,8 @@ function loadQues (){
     choice.type = "radio";
     choice.name = "answer";
      choice.value = option;
-     label.textContent = option;
-     opt.append(choice, label);
+     label.append(choice, option);
+     opt.append(label);
 });
 }
 function checkAns() { const selected = document.querySelector('input[name="answer"]:checked');
@@ -58,6 +65,7 @@ function checkAns() { const selected = document.querySelector('input[name="answe
         loadQues();}
         else {
     loadScore();
+    document.getElementById("btn").disabled = true;
   }
 }
 function loadScore() {
