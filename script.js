@@ -2,8 +2,7 @@
   {question : "Who plays Lance?",
     correct_answer: "John Francis Daley",
     incorrect_answers: ["John Miller", "Henry Finnigan", "John Mayer"],
-    image: "LANCE_2.jpeg"
-},
+    image : "lance2.jpeg"},
 {question : "When is his first appearance?",
     correct_answer: "season 3",
     incorrect_answers: ["season 1", "season 7", "season 2"],
@@ -12,12 +11,12 @@
 {question : "Did Lance know he had become a father?",
     correct_answer: "no",
     incorrect_answers: ["yes, Daisy told him", "yes, Booth told him"],
-    image: "LANCE_4.webp",
+    image: "lance_8.webp",
 },
 {question : "Who does Lance look up to the most?",
     correct_answer: "Booth",
     incorrect_answers: ["Brennan", "Daisy", "his mom"],
-    image: "LANCE5.jpeg"
+    image: "LANCE5.png"
 },
 {question : "What does Booth call Sweets' ability to predict behavior?",
     correct_answer: "jedi mind tricks",
@@ -42,8 +41,8 @@ function loadQues (){
     const opt = document.getElementById("opt");
      const current = Questions[currQuestion];
       ques.innerText = current.question;
-     sidePic.removeAttribute("src");
-      document.getElementById("side-pic").src = current.image;
+     
+     document.getElementById("side-pic").src = current.image;
 
        opt.innerHTML = "";
        [current.correct_answer]
