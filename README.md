@@ -1,6 +1,6 @@
 ## All things Lance
 ***A fanpage about Lance Sweets from the tv series bones. It includes info about him and a quiz.***
- This is my first project that i have made for Hack club. 
+ 
 # In this website were used:
  
   - HMTL, CSS and JavaScript in Codespaces.
@@ -29,5 +29,5 @@ in terminal to try it out live.
  https://ameliawintergarden.github.io/BonesTV-Lance-Sweets-/
   ```
 
-
+# AI
 - I partly used AI and tutorials for the pop-up and quiz 
